@@ -1,0 +1,6 @@
+{
+  "name": "meu-web-component",
+  "version": "1.0.0",
+  "main": "meu-botao.js",
+  "type": "module"
+}
